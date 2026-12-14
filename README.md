@@ -11,7 +11,7 @@ A small translucent circle shows the active workspace on each monitor. Move the 
 Requires the Omarchy shell with its Quickshell plugin API and a running Hyprland session.
 
 ```sh
-omarchy plugin add https://github.com/mateuszruszkowski/omarchy-workspace-orb.git --enable
+omarchy plugin add https://github.com/8b49-studio/workspace-orb.git --enable
 omarchy bar move matt.workspace-orb --after omarchy.clock
 ```
 
@@ -45,7 +45,7 @@ omarchy plugin update matt.workspace-orb
 omarchy plugin disable matt.workspace-orb
 ```
 
-Updates follow the repository’s default branch. Tagged versions and their notes are available under [Releases](https://github.com/mateuszruszkowski/omarchy-workspace-orb/releases).
+Updates follow the repository’s default branch. Tagged versions and their notes are available under [Releases](https://github.com/8b49-studio/workspace-orb/releases).
 
 ## Development
 
